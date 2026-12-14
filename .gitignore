@@ -1,0 +1,7 @@
+/work/
+/evidence/
+/masters/
+/videos/
+.DS_Store
+*.zip
+*.log
